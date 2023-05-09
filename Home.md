@@ -1,6 +1,6 @@
 
 
-# 과제 개요
+## 과제 개요
 | URL |
 |:---:|
 |[   서브젝트   ](https://cdn.intra.42.fr/pdf/pdf/81875/en.subject.pdf)|
@@ -10,7 +10,7 @@
 
 
 
-# DB
+## DB
 <img width="1157" alt="image" src="https://user-images.githubusercontent.com/69143394/237011737-91596003-0a4c-4480-bbe6-2dc0f3504812.png">
 
 
@@ -22,7 +22,7 @@
 | Game socket API |[Game socket API notion link]()|
 | chat socket API |[chat socket API notion link]()|
 
-# 기술 
+## 기술 
 |파트| URL |
 |---|:---:|
 |architecture|[ Transcendence architecture ](https://github.com/orgs/3DPong/discussions/15)|
