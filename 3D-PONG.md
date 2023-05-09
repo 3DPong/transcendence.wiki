@@ -1,9 +1,9 @@
 
 
 # 과제 요구사항
-|날짜| 회의록 |
-|---|:---:|
-|||
+
+|:---:|
+|https://github.com/3DPong/transcendence/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD|
 
 
 # DB
