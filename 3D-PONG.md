@@ -1,9 +1,8 @@
 
 
-# 과제 요구사항
+# 과제 개요
 
-|:---:|
-|https://github.com/3DPong/transcendence/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD|
+[요구사항](https://github.com/3DPong/transcendence/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD)
 
 
 # DB
