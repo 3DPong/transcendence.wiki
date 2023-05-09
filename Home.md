@@ -22,4 +22,10 @@
 | Game socket API |[Game socket API notion link]()|
 | chat socket API |[chat socket API notion link]()|
 
+# 기술 
+|파트| URL |
+|---|:---:|
+|architecture|[ Transcendence architecture ](https://github.com/orgs/3DPong/discussions/15)|
+| two-factor authentication |[OTP를 통한 2FA 인증 정리](https://github.com/orgs/3DPong/discussions/60)|
+
 
