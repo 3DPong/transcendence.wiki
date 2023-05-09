@@ -18,7 +18,7 @@
 # API 명세
 |파트| URL |
 |---|:---:|
-| API |https://www.notion.so/Transcendence-27904b058bb9440dbaa63c26ec66149e?p=185a9671e7f24268a0dbca0f66ad3f13&pm=s|
-| Game socket API |https://www.notion.so/Transcendence-27904b058bb9440dbaa63c26ec66149e?p=dc98bf16c57248efa4b8bdd6896b1047&pm=s|
-| chat socket API ||
+| API |[API notion link](https://www.notion.so/Transcendence-27904b058bb9440dbaa63c26ec66149e?p=185a9671e7f24268a0dbca0f66ad3f13&pm=s)|
+| Game socket API |[Game socket API notion link](https://www.notion.so/Transcendence-27904b058bb9440dbaa63c26ec66149e?p=dc98bf16c57248efa4b8bdd6896b1047&pm=s)|
+| chat socket API |[chat socket API notion link]()|
 
