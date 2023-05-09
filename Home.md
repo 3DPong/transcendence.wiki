@@ -15,7 +15,7 @@
 
 
 
-# API 명세
+## API 명세
 |파트| URL |
 |---|:---:|
 | API |[API notion link]()|
@@ -26,6 +26,7 @@
 |파트| URL |
 |---|:---:|
 |architecture|[ Transcendence architecture ](https://github.com/orgs/3DPong/discussions/15)|
+|seeder|[테스트 데이터 사용하기](https://github.com/orgs/3DPong/discussions/13)|
 | two-factor authentication |[OTP를 통한 2FA 인증 정리](https://github.com/orgs/3DPong/discussions/60)|
 
 
