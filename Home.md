@@ -18,8 +18,8 @@
 # API 명세
 |파트| URL |
 |---|:---:|
-| API |[API notion link](https://www.notion.so/API-185a9671e7f24268a0dbca0f66ad3f13?pvs=4)|
-| Game socket API |[Game socket API notion link](https://www.notion.so/Game-Socket-API-dc98bf16c57248efa4b8bdd6896b1047?pvs=4s)|
+| API |[API notion link]()|
+| Game socket API |[Game socket API notion link]()|
 | chat socket API |[chat socket API notion link]()|
 
 
